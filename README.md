@@ -9,6 +9,9 @@ pinned: false
 
 # Self-Supervised Defect Detection (PatchCore-Lite)
 
+> **Moved.** This project is now part of [ForgeVision](https://github.com/pranayr710/forgevision) (`anomaly/patchcore_lite/`), with its history kept. This repository is archived and no longer updated.
+
+
 An end-to-end **"Label-Free"** computer vision pipeline for detecting unknown surface defects, training **exclusively** on images of perfect parts.
 
 ---
@@ -167,3 +170,10 @@ Hazelnut with hole: Focused red highlight on the hole
 ## 📜 License
 
 This project is for educational and research purposes.
+
+## Team
+
+- **Himesh Reddy Konda** (lead): PatchCore-Lite implementation, feature fusion and pixel AUROC fixes, Docker/API deployment.
+- **pranayr710**: project pages and documentation.
+
+On MVTec AD screw (CPU), this PatchCore-Lite design reaches 0.880 image AUROC with a 3.7 MB memory bank at 15 ms/img, measured in ForgeVision `results/anomaly.json`.
